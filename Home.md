@@ -1,6 +1,6 @@
 Markdown Cheat Sheet
 
-Headings 
+###### Headings 
 
 # H1
 ## H2
@@ -17,7 +17,7 @@ Alt-H1
 Alt-H2
 ------
 
-Emphasis
+###### Emphasis
 
 Emphasis, aka italics, with *asterisks* or _underscores_.
 
@@ -28,7 +28,7 @@ Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 
 
-Lists
+###### Lists
 
 1. First ordered list item
 2. Another item
@@ -47,7 +47,7 @@ Lists
 - Or minuses
 + Or pluses
 
-Links
+###### Links
 
 [I'm an inline-style link](https://www.google.com)
 
@@ -72,7 +72,7 @@ Some text to show that the reference links can follow later.
 [link text itself]: http://www.reddit.com
 
 
-Images
+###### Images
 
 Here's our logo (hover to see the title text):
 
@@ -104,7 +104,7 @@ No language indicated, so no syntax highlighting.
 But let's throw in a <b>tag</b>.
 ```
 
-Tables
+###### Tables
 
 Colons can be used to align columns.
 
@@ -124,7 +124,7 @@ Markdown | Less | Pretty
 1 | 2 | 3
 
 
-Blockquotes
+###### Blockquotes
 
 > Blockquotes are very handy in email to emulate reply text.
 > This line is part of the same quote.
@@ -134,7 +134,7 @@ Quote break.
 > This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
 
 
-Inline HTML
+###### Inline HTML
 
 <dl>
   <dt>Definition list</dt>
@@ -145,7 +145,7 @@ Inline HTML
 </dl>
 
 
-Horizontal Rule
+###### Horizontal Rule
 
 Three or more...
 
