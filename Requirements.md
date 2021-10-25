@@ -1,0 +1,6 @@
+- System should be requiring authentication from users.
+- System should be decreasing stars when users sell their labor.
+- System should be asking users to their abilities. 
+- System should be proving users to follow each other. 
+- System should be providing tag option for profiles of the users. 
+- System should be 
