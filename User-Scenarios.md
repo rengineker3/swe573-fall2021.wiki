@@ -14,3 +14,6 @@ Ann wants to find an ability to learn but it's hard to find a suitable ability f
 
 Justin wants to sell different ability and he wants to be found by different ability he offered not only one ability. So, he can add his abilities to catch more people. Thus, he can teach different abilities to other people. 
 
+## Scenario #5
+
+Ali wants to share his ability to others so, he can show his ability and increase his credibility from other people. Thus, system should allowed to share videos and photos show other users timeline. 
