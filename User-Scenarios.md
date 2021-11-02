@@ -8,3 +8,9 @@ Carl wants to learn how to fix dishwasher to impress her friends but he doesn't 
 
 ## Scenario #3
 
+Ann wants to find an ability to learn but it's hard to find a suitable ability from all the announcements. However she wants to search but she also wants to search more than one ability. She wants to use sort function on the system so she can sort abilities and she can find a proper ability to learn for herself. 
+
+## Scenario #4
+
+Justin wants to sell different ability and he wants to be found by different ability he offered not only one ability. So, he can add his abilities to catch more people. Thus, he can teach different abilities to other people. 
+
