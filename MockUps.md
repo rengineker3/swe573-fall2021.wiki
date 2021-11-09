@@ -21,4 +21,6 @@ If a user want to join a lesson they must send a message to a person who will gi
 
 This screen is where users catch and find ability, users and events. At 'What's New?' section people can catch sharing of the people they follow. 'Upcoming Event' section shows lessons or events that user will take, give or join. 'You may interest...' section is for catch new users or new lessons added according to user interest. If user like a lessons or user they can click and go to that user profile and follow or send a message to join that lesson.
 
+On the top of the screen there is a profile, settings and message buttons users can easily access to these pages via these buttons. And there will also a search part too. Users can search multiple things / tags from this search button. 
+
 ![Home](https://i.ibb.co/5FBMbBq/Ekran-Resmi-2021-11-09-15-32-30.png)
