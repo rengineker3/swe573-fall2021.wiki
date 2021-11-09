@@ -6,15 +6,15 @@ Users can design their profile from their profile screen. This screen is for qui
 
 ![Registration](https://i.ibb.co/7QzftXX/Ekran-Resmi-2021-11-08-19-28-47.png)
 
-
+## Profile
 
 This screen is showing how user profile screen was saw from other users. Screen contains profile picture, username and name, short bio and tags to find easily by other users, and followers and following number of the user. Also an announcement part include this screen which is provide an opportunity to users to share their event, lesson announcement to other users. When user share an announcement on this part it can also seen at followers' home page too. And if someone added same ability at their profile to take a lesson it will be shown at their home page too. 
 
 
 ![Profile](https://i.ibb.co/VTsYTMh/Ekran-Resmi-2021-11-09-15-31-59.png)
 
+## Home
 
-
-
+This screen is where users catch and find ability, users and events. At 'What's New?' section people can catch sharing of the people they follow. 'Upcoming Event' section shows lessons or events that user will take, give or join. 'You may interest...' section is for catch new users or new lessons added according to user interest. 
 
 ![Home](https://i.ibb.co/5FBMbBq/Ekran-Resmi-2021-11-09-15-32-30.png)
