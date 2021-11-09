@@ -7,3 +7,4 @@ Swe 573 Fall 2021 Term Project Wiki.
 * [Requirements](https://github.com/rengineker3/swe573-fall2021/wiki/Requirements)
 * [User Stories](https://github.com/rengineker3/swe573-fall2021/wiki/User-Stories)
 * [User Scenarios](https://github.com/rengineker3/swe573-fall2021/wiki/User-Scenarios)
+* [Mock Ups](https://github.com/rengineker3/swe573-fall2021/wiki/MockUps)
