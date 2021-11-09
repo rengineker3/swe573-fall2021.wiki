@@ -1,4 +1,4 @@
-![Registration Screen](https://ibb.co/vhBF4HH)
+![Registration](https://i.ibb.co/5FBMbBq/Ekran-Resmi-2021-11-09-15-32-30.png)
 
 
 
