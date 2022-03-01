@@ -22,6 +22,18 @@
 - System should be increasing credits when users take service.
 - Users should be adding description, image, tags, duration, capacity, service date. 
 - Applicants should be adding comments and giving rates after service is finished. 
-- System should be informing service organizer when other users apply his/her service. 
+- System should be informing with a notification feature service organizer when other users apply his/her service. 
+- Users should be accepting other users request.
+- System should defining geolocation on services. 
+ 
+
+
+
+## Event 
+
+- System should not decrease or increase when users applied to an offer. 
+- System should not defining a capacity on events. 
+- System should not defining rating and commenting parts. 
+- System should defining geolocation on events. 
 
  
