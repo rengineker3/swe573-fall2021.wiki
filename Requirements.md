@@ -3,7 +3,7 @@
 
 1. ## Login - Signup
 
- 1. System should be requiring authentication from users.
+> 1. System should be requiring authentication from users.
  2. System should be defining maximum 15 credits in their balance take services when they login.
  3. In login page users should identify their password. 
  4. Without email, name and password users shouldn't join the website. 
