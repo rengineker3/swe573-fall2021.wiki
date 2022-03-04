@@ -1,12 +1,12 @@
 ### System Requirements 
 
 
-## 1. Login - Signup
+1. ## Login - Signup
 
-1.1 System should be requiring authentication from users.
-1.2 System should be defining maximum 15 credits in their balance take services when they login.
-1.3 In login page users should identify their password. 
-1.4 Without email, name and password users shouldn't join the website. 
+1. 1. System should be requiring authentication from users.
+1. 2. System should be defining maximum 15 credits in their balance take services when they login.
+1. 3. In login page users should identify their password. 
+1. 4. Without email, name and password users shouldn't join the website. 
 
 ## 2. Profile 
 
